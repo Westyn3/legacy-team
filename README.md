@@ -1,4 +1,14 @@
-# The Legacy Team website
+# The Legacy Team — Lake Lanier & North Atlanta Real Estate
+
+**Official website: [thelegacyteamkw.com](https://thelegacyteamkw.com/)**
+
+The Legacy Team is Karen Hilliard and Britney Javens, Realtors with Keller Williams North Atlanta, helping buyers and sellers on Lake Lanier and across North Atlanta. Visit [thelegacyteamkw.com](https://thelegacyteamkw.com/) for community guides, the journal and contact info.
+
+This repository holds the source code for the website, built and maintained by [Knoxline Systems](https://www.knoxlinesystems.com/).
+
+---
+
+## Maintenance notes
 
 Team site for Karen Hilliard and Britney Javens (Keller Williams North Atlanta).
 Static HTML, built by one Python script and deployed to GitHub Pages by GitHub Actions.
