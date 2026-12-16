@@ -4,9 +4,11 @@ on:
   push:
     branches: [main]
   schedule:
-    # Every Friday at 11:05 UTC: 7:05 AM Eastern in summer, 6:05 AM in winter.
-    # Publishes any journal post whose date has arrived. GitHub can start scheduled runs late; same day is normal.
-    - cron: '5 11 * * 5'
+    # Publishes any journal post whose date has arrived (posts go out on Fridays).
+    # GitHub can start scheduled runs many hours late, so run every 2 hours on Friday
+    # from 11:17 UTC (6:17 AM Eastern in winter), plus one early-Saturday safety run.
+    - cron: '17 11-23/2 * * 5'
+    - cron: '17 3 * * 6'
   workflow_dispatch:
 
 permissions:
