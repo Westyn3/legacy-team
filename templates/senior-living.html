@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+{% block title %}North Atlanta Senior Living & 55+ New Homes | The Legacy Team{% endblock %}
+{% block description %}Compare North Atlanta and Lake Lanier senior living, assisted living and memory care by distance to nearby hospitals, plus active 55+ new construction.{% endblock %}
+{% block content %}
+<section class="on-dark page-hero">
+  <div class="wrap">
+    <div class="ph-text">
+      <ol class="crumbs"><li><a href="{{ u('/') }}">Home</a></li><li><a href="{{ u('/sell/') }}">Sell</a></li><li><a href="{{ u('/life-transitions/') }}">Life transitions</a></li><li>Senior living guide</li></ol>
+      <h1 class="display d1">Senior living and 55+ new homes, in one place.</h1>
+      <p class="lede">Planning a move to independent living, assisted living or memory care, or looking for a low-maintenance 55+ new home? Karen Hilliard and Britney Javens help seniors and their families compare options across North Atlanta and Lake Lanier, including how close each community is to a major hospital, and we coordinate the sale of the current home.</p>
+      <div class="actions"><a class="btn" href="#contact">Schedule a confidential consultation</a><a class="btn btn-ghost" href="{{ u('/5-step-transition-plan.pdf') }}" download>Get our free 5-Step Plan (PDF)</a></div>
+    </div>
+    <div class="ph-img"><img src="{{ a('img/team.jpg') }}" alt="Karen Hilliard and Britney Javens of The Legacy Team seated together" /></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <h2 class="display d2">Planning a move with care and healthcare access in mind.</h2>
+    <div class="prose lede">
+      <p>Choosing where to live next is one of the biggest decisions a family makes, and it is rarely only about the home. For many families, the right next chapter depends on the support a parent needs today, what they may need later, and how close they will be to doctors, specialists and a hospital they trust.</p>
+      <p>North Atlanta and Lake Lanier offer a wide range of choices: independent living for active seniors, assisted living for help with daily routines, memory care for loved ones living with dementia, and continuing care or Life Plan communities where residents can move between levels of care on one campus. For those who want to own a home and keep an active, low-maintenance lifestyle, several 55+ new construction communities are selling across Forsyth, Cherokee, Hall and Dawson counties.</p>
+      <p>This guide brings those options together, with the approximate driving distance from each community to the nearest major hospital. Use it as a starting point for conversations with your family, and let us help with the real estate side: selling the current home, timing the move and finding the right fit.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section on-stone">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="display d2">Major hospitals at a glance.</h2>
+      <p class="soft">Six hospitals serve North Atlanta and the Lake Lanier area. Names and street addresses were confirmed on each hospital system's website on December 21, 2026.</p>
+    </div>
+    <div class="tbl-wrap"><table class="tbl tbl-narrow"><thead><tr><th>Hospital</th><th>Address</th><th>Area served</th></tr></thead><tbody><tr><td>Wellstar North Fulton Medical Center</td><td>3000 Hospital Blvd, Roswell, GA 30076</td><td>Roswell, Alpharetta, Milton &amp; North Fulton</td></tr><tr><td>Emory Johns Creek Hospital</td><td>6325 Hospital Pkwy, Johns Creek, GA 30097</td><td>Johns Creek, Suwanee &amp; South Forsyth</td></tr><tr><td>Northside Hospital Forsyth</td><td>1200 Northside Forsyth Dr, Cumming, GA 30041</td><td>Cumming &amp; Forsyth County</td></tr><tr><td>Northside Hospital Cherokee</td><td>450 Northside Cherokee Blvd, Canton, GA 30115</td><td>Canton, Woodstock &amp; Cherokee County</td></tr><tr><td>Northeast Georgia Medical Center Gainesville</td><td>743 Spring St NE, Gainesville, GA 30501</td><td>Gainesville &amp; Lake Lanier area</td></tr><tr><td>Northeast Georgia Medical Center Braselton</td><td>1400 River Pl, Braselton, GA 30517</td><td>Braselton, Buford &amp; South Hall</td></tr></tbody></table></div>
+  </div>
+</section>
+
+<section class="section" id="senior-living">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="display d2">Senior living communities in North Atlanta and Lake Lanier.</h2>
+      <p class="soft">Fourteen communities, with the care levels each offers and the nearest major hospital. Filter by the level of care you are considering.</p>
+    </div>
+    <div class="fchips" role="group" aria-label="Filter by care level"><button type="button" data-group="care" data-filter="all" aria-pressed="true">All 14</button><button type="button" data-group="care" data-filter="IL" aria-pressed="false">Independent living</button><button type="button" data-group="care" data-filter="AL PC" aria-pressed="false">Assisted / personal care</button><button type="button" data-group="care" data-filter="MC" aria-pressed="false">Memory care</button><button type="button" data-group="care" data-filter="CCRC" aria-pressed="false">CCRC / Life Plan</button></div>
+    <p class="tbl-count" id="fac-count" aria-live="polite">Showing all 14 communities</p>
+    <div class="tbl-wrap"><table class="tbl" id="fac-table"><thead><tr><th>Community</th><th>City</th><th>Care levels</th><th>Nearest major hospital</th><th class="num">Approx. distance</th><th>Website</th></tr></thead><tbody><tr data-care="IL AL MC"><td>Village Park Alpharetta</td><td>Alpharetta</td><td>IL, AL, MC</td><td>Wellstar North Fulton Medical Center</td><td class="num">3.9 mi</td><td><a class="link" href="https://villageparkseniorliving.com/communities/village-park-alpharetta/" target="_blank" rel="noopener nofollow">villageparkseniorliving.com</a></td></tr><tr data-care="IL AL MC"><td>Atria North Point</td><td>Alpharetta</td><td>IL, AL, MC</td><td>Wellstar North Fulton Medical Center</td><td class="num">1.9 mi</td><td><a class="link" href="https://atriaseniorliving.com/retirement-communities/atria-north-point-alpharetta-ga" target="_blank" rel="noopener nofollow">atriaseniorliving.com</a></td></tr><tr data-care="AL MC"><td>The Phoenix at Milton</td><td>Milton</td><td>AL, MC</td><td>Wellstar North Fulton Medical Center</td><td class="num">6.3 mi</td><td><a class="link" href="https://phoenixsrliving.com/communities/the-phoenix-at-milton/" target="_blank" rel="noopener nofollow">phoenixsrliving.com</a></td></tr><tr data-care="IL AL MC"><td>Brookdale Chambrel Roswell</td><td>Roswell</td><td>IL, AL, MC</td><td>Wellstar North Fulton Medical Center</td><td class="num">2.2 mi</td><td><a class="link" href="https://brookdale.com/en/communities/brookdale-chambrel-roswell.html" target="_blank" rel="noopener nofollow">brookdale.com</a></td></tr><tr data-care="CCRC IL AL MC"><td>St. George Village</td><td>Roswell</td><td>CCRC / Life Plan (IL, AL, MC &amp; skilled nursing, 62+)</td><td>Wellstar North Fulton Medical Center</td><td class="num">5.0 mi</td><td><a class="link" href="https://stgeorgevillage.org" target="_blank" rel="noopener nofollow">stgeorgevillage.org</a></td></tr><tr data-care="IL AL MC"><td>Belmont Village Johns Creek</td><td>Johns Creek area (Suwanee mailing address)</td><td>IL, AL, MC</td><td>Emory Johns Creek Hospital</td><td class="num">0.5 mi</td><td><a class="link" href="https://belmontvillage.com/locations/johns-creek-georgia" target="_blank" rel="noopener nofollow">belmontvillage.com</a></td></tr><tr data-care="IL AL MC"><td>Celebration Village Forsyth</td><td>Suwanee (serves Cumming &amp; Johns Creek)</td><td>IL, AL, MC (plus Concierge Living)</td><td>Emory Johns Creek Hospital</td><td class="num">2.6 mi</td><td><a class="link" href="https://celebrationvillageforsyth.com" target="_blank" rel="noopener nofollow">celebrationvillageforsyth.com</a></td></tr><tr data-care="AL MC"><td>The Claiborne at Johns Creek</td><td>Cumming</td><td>AL, MC</td><td>Emory Johns Creek Hospital</td><td class="num">3.7 mi</td><td><a class="link" href="https://theclaiborne.com/claiborne-at-johns-creek/" target="_blank" rel="noopener nofollow">theclaiborne.com</a></td></tr><tr data-care="IL PC MC"><td>The Glen Villas</td><td>Cumming</td><td>IL, PC, MC</td><td>Northside Hospital Forsyth</td><td class="num">1.8 mi</td><td><a class="link" href="https://theglenvillas.com" target="_blank" rel="noopener nofollow">theglenvillas.com</a></td></tr><tr data-care="IL AL"><td>The Everly at Gracemont</td><td>Cumming</td><td>IL, AL</td><td>Northside Hospital Forsyth</td><td class="num">12.6 mi</td><td><a class="link" href="https://gracemanagement.com/communities/the-everly-at-gracemont/" target="_blank" rel="noopener nofollow">gracemanagement.com</a></td></tr><tr data-care="PC MC"><td>Regency House Buford</td><td>Buford</td><td>PC (assisted living), MC</td><td>Northeast Georgia Medical Center Braselton</td><td class="num">11.8 mi</td><td><a class="link" href="https://regencybuford.com" target="_blank" rel="noopener nofollow">regencybuford.com</a></td></tr><tr data-care="AL MC"><td>The Phoenix at Lake Lanier</td><td>Gainesville</td><td>AL, MC</td><td>Northeast Georgia Medical Center Gainesville</td><td class="num">3.5 mi</td><td><a class="link" href="https://phoenixsrliving.com/communities/the-phoenix-at-lake-lanier/" target="_blank" rel="noopener nofollow">phoenixsrliving.com</a></td></tr><tr data-care="CCRC IL AL MC"><td>Lanier Village Estates</td><td>Gainesville</td><td>CCRC / Life Plan (IL, AL, MC &amp; skilled care)</td><td>Northeast Georgia Medical Center Gainesville</td><td class="num">6.8 mi</td><td><a class="link" href="https://actsretirement.org/communities/georgia/lanier-village-estates/" target="_blank" rel="noopener nofollow">actsretirement.org</a></td></tr><tr data-care="AL MC"><td>The Grove at Hidden Valley (formerly Cedarhurst of Canton)</td><td>Canton</td><td>AL, MC</td><td>Northside Hospital Cherokee</td><td class="num">6.9 mi</td><td><a class="link" href="https://grovehiddenvalley.com" target="_blank" rel="noopener nofollow">grovehiddenvalley.com</a></td></tr></tbody></table></div>
+    <p class="tbl-note">IL = Independent Living, AL = Assisted Living, MC = Memory Care, PC = Personal Care, CCRC = Continuing Care / Life Plan. Distances are approximate driving miles to the nearest hospital listed above.</p>
+    <p class="tbl-note"><strong>A note for visitors:</strong> This list is a starting point, not a ranking or endorsement. Care levels, licensing, availability and pricing can change, so please confirm details directly with each community, and talk with your loved one's physician about the level of care that fits.</p>
+  </div>
+</section>
+
+<section class="section on-stone" id="new-construction-55">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="display d2">New construction 55+ and active adult communities.</h2>
+      <p class="soft">Nine communities with homes on sale now, from single-level ranches to lake-view townhomes. Filter by county.</p>
+    </div>
+    <div class="fchips" role="group" aria-label="Filter by county"><button type="button" data-group="region" data-filter="all" aria-pressed="true">All 9</button><button type="button" data-group="region" data-filter="Forsyth" aria-pressed="false">Forsyth</button><button type="button" data-group="region" data-filter="Cherokee" aria-pressed="false">Cherokee</button><button type="button" data-group="region" data-filter="Hall" aria-pressed="false">Hall / Lanier</button><button type="button" data-group="region" data-filter="Dawson" aria-pressed="false">Dawson</button></div>
+    <p class="tbl-count" id="new-count" aria-live="polite">Showing all 9 communities</p>
+    <div class="tbl-wrap"><table class="tbl" id="new-table"><thead><tr><th>Community</th><th>City / county</th><th>Builder</th><th>Home style and highlights</th><th>Nearest hospital</th><th class="num">Approx. distance</th></tr></thead><tbody><tr data-region="Forsyth"><td>The Courtyards by The Manor</td><td>Alpharetta address (West Forsyth)</td><td>Epcon Communities</td><td>Gated 55+ single-level ranch homes, 2&ndash;4 beds; clubhouse, fitness, pool, pickleball; selling Phase III</td><td>Northside Hospital Forsyth</td><td class="num">10.9 mi</td></tr><tr data-region="Forsyth"><td>The Orchards of South Forsyth</td><td>Cumming / Forsyth</td><td>The Orchards Group</td><td>55+ villa townhomes (primary on main) and ranch condos; 88 homesites; builder notes 75% sold</td><td>Northside Hospital Forsyth</td><td class="num">4.4 mi</td></tr><tr data-region="Forsyth"><td>The Courtyards at Post Road</td><td>Cumming / Forsyth</td><td>Epcon Communities</td><td>Low-maintenance 55+ single-level ranch homes with private garden courtyards, 2&ndash;4 beds; dog park</td><td>Northside Hospital Forsyth</td><td class="num">9.6 mi</td></tr><tr data-region="Forsyth"><td>Orchards of Coal Mountain</td><td>Cumming / Forsyth</td><td>The Orchards Group</td><td>55+ active adult, 66 duplex-style homes (two per building) with private driveways; now selling</td><td>Northside Hospital Forsyth</td><td class="num">8.6 mi</td></tr><tr data-region="Cherokee"><td>Soleil Belmont Park</td><td>Canton / Cherokee</td><td>Patrick Malloy Communities</td><td>55+ resort-style community; pool, clubhouse, fitness center, pickleball; 2026 OBIE 55+ Community of the Year</td><td>Northside Hospital Cherokee</td><td class="num">9.7 mi</td></tr><tr data-region="Cherokee"><td>Cooks Farm</td><td>Woodstock / Cherokee</td><td>Southwyck Homes</td><td>Gated 55+ community of 67 craftsman-inspired ranch homes; quick move-in options; near downtown Woodstock</td><td>Northside Hospital Cherokee</td><td class="num">15.6 mi</td></tr><tr data-region="Hall"><td>Lanier Landing &ndash; Reserve Collection</td><td>Gainesville / Hall</td><td>Encore by David Weekley Homes</td><td>Gated 55+ community; lake-view pool, clubhouse, pickleball, boat and RV storage</td><td>Northeast Georgia Medical Center Gainesville</td><td class="num">4.8 mi</td></tr><tr data-region="Hall"><td>Lake Society on Lake Lanier</td><td>Gainesville / Hall</td><td>O'Dwyer Homes</td><td>55+ on Lake Lanier; semi-custom ranch homes with main-level living; community docks, boat slips, 14,000 sq ft club</td><td>Northeast Georgia Medical Center Gainesville</td><td class="num">4.1 mi</td></tr><tr data-region="Dawson"><td>Silver Leaf</td><td>Dawsonville / Dawson</td><td>Kerley Family Homes</td><td>55+ active adult townhomes, 43 homes; primary bedroom on main; exterior &amp; lawn maintenance in HOA</td><td>Northside Hospital Forsyth</td><td class="num">21.9 mi</td></tr></tbody></table></div>
+    <p class="tbl-note">Each community above showed active sales on the builder's website on December 21, 2026. Distances are approximate driving miles to the nearest major hospital.</p>
+    <h3 class="display d4" style="margin-top:40px;">Coming soon or close-out</h3>
+    <ul class="plain-list"><li><strong>Crescent Pointe at Great Sky</strong> (David Weekley Homes, Canton): 55+ community in Final Opportunities / Close Out (~6.0 mi to Northside Hospital Cherokee).</li><li><strong>The Courtyards at East Cherokee</strong> (Epcon Communities, Canton): new 55+ community accepting reservations, coming soon.</li><li><strong>Duncan Pointe</strong> (Pulte Homes, Braselton): active adult community listed as coming soon.</li><li><strong>Cresswind at Dawson Springs</strong> (Kolter Homes, Dawsonville): planned 750-home 55+ community listed as coming soon.</li></ul>
+    <div class="prose" style="margin-top:32px;max-width:52em;">
+      <p><strong>Prefer a mixed-age neighborhood?</strong> Many new construction communities across North Atlanta and Lake Lanier are not age-restricted but still offer main-level living, ranch plans or primary bedrooms on the main floor. We can search current new construction for main-level living in the area you prefer.</p>
+      <p><strong>Why buyer representation matters with new construction.</strong> The builder's sales representative works for the builder. Having your own Realtors means someone is looking out for your interests when you compare communities, review the builder's contract, understand incentives and upgrade pricing, and plan inspections. Karen's construction management background and Britney's renovation experience help when walking a new build and judging construction details.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="display d2">How we help, in five steps.</h2>
+      <p class="soft">Karen and Britney are Realtors, not care advisors. We do not choose a care community for you, but we coordinate the real estate around your decision: selling the current home, timing the closing with the move-in date, and representing you on your next purchase, including new construction.</p>
+    </div>
+    <ol class="steps">
+      <li><h3 class="display d4">Initial consultation</h3><p>We meet with you (and family members if needed) to provide a complimentary home evaluation. Together, we review your timeline and create the best plan of action for your transition.</p></li>
+      <li><h3 class="display d4">Getting organized</h3><p>Our professional Home Organizer meets with you to determine which items you would like to keep in the family, helping make the process simple and stress-free.</p></li>
+      <li><h3 class="display d4">Taking inventory</h3><p>Once we know what stays in the family, our Estate Sale Specialist helps you decide what to sell, donate or appraise. If desired, they will coordinate a full estate sale for you.</p></li>
+      <li><h3 class="display d4">Preparing the home for sale</h3><p>With personal items organized, we bring in trusted trade professionals to handle any necessary repairs or improvements to get your home &ldquo;show ready.&rdquo;</p></li>
+      <li><h3 class="display d4">Marketing and selling the home</h3><p>We market your home to attract serious buyers and secure top dollar. Our team also coordinates movers, packers and any additional services needed for an easy and effortless transition.</p></li>
+    </ol>
+    <div class="actions" style="margin-top:36px;"><a class="btn" href="{{ u('/5-step-transition-plan.pdf') }}" download>Download the 5-Step Plan (PDF)</a><a class="btn btn-ghost" href="{{ u('/life-transitions/') }}">More about life transitions</a></div>
+  </div>
+</section>
+
+<section class="section on-dark">
+  <div class="wrap split">
+    <h2 class="display d2">Planning a move for yourself or a parent?</h2>
+    <div class="prose lede">
+      <p>Whether you are comparing senior living communities, touring 55+ new construction, or getting a family home ready to sell, we are glad to talk it through at your pace. Schedule a confidential, no-pressure conversation with Karen and Britney, or download the free 5-Step Transition Plan. Meet by phone, over Zoom, at the Keller Williams North Atlanta office, or at your home.</p>
+      <p>Community information was gathered from each community's or builder's website in December 2026 and is provided for general information only. Care levels, licensing, availability, pricing, incentives and construction status change often, so please verify all details directly with the community or builder. Distances are approximate driving miles calculated from published addresses and may vary by route and traffic. Karen Hilliard and Britney Javens are licensed Realtors, not medical, legal, financial or senior care advisors. Decisions about care levels should be made with your family and healthcare providers, and contract or financial questions with the appropriate professional. Listing a community here is not an endorsement.</p>
+      <div class="actions" style="margin-top:28px;"><a class="btn" href="#contact">Schedule a conversation</a><a class="btn btn-ghost" href="{{ u('/5-step-transition-plan.pdf') }}" download>Download the 5-Step Plan (PDF)</a></div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  function wire(tableId,countId,attr,grp){
+    var rows=[].slice.call(document.querySelectorAll('#'+tableId+' tbody tr'));
+    var chips=[].slice.call(document.querySelectorAll('.fchips button[data-group="'+grp+'"]'));
+    chips.forEach(function(c){c.addEventListener('click',function(){
+      var f=c.getAttribute('data-filter').split(' ');
+      chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false');});
+      var n=0;
+      rows.forEach(function(r){
+        var tags=(r.getAttribute(attr)||'').split(' ');
+        var show=f[0]==='all'||f.some(function(k){return tags.indexOf(k)>-1;});
+        r.style.display=show?'':'none'; if(show)n++;
+      });
+      document.getElementById(countId).textContent=(f[0]==='all'?'Showing all ':'Showing ')+n+(n===1?' community':' communities');
+    });});
+  }
+  wire('fac-table','fac-count','data-care','care');
+  wire('new-table','new-count','data-region','region');
+})();
+</script>
+{% endblock %}

@@ -202,6 +202,7 @@ def main():
     render("buy.html", "/buy/", trail=[("Buy", "/buy/")])
     render("sell.html", "/sell/", trail=[("Sell", "/sell/")])
     render("transitions.html", "/life-transitions/", trail=[("Sell", "/sell/"), ("Life transitions", "/life-transitions/")])
+    render("senior-living.html", "/north-atlanta-senior-living-55-plus/", trail=[("Sell", "/sell/"), ("Life transitions", "/life-transitions/"), ("Senior living and 55+ guide", "/north-atlanta-senior-living-55-plus/")])
     render("expired.html", "/expired-withdrawn-listings/", trail=[("Sell", "/sell/"), ("Expired and withdrawn listings", "/expired-withdrawn-listings/")])
     render("luxury.html", "/luxury-homes/", trail=[("Luxury homes", "/luxury-homes/")])
     render("land.html", "/land-and-lots/", trail=[("Land and lots", "/land-and-lots/")])

@@ -377,3 +377,19 @@ input:focus, select:focus, textarea:focus { outline: none; border-bottom-color: 
 /* Inner heroes with an image use the smaller display size so long words fit the column */
 .page-hero .ph-text { min-width: 0; }
 .page-hero:not(.plain) h1 { font-size: clamp(2.3rem, 5vw, 4.4rem); overflow-wrap: break-word; }
+
+/* ── Senior living guide: filter chips + tables ── */
+.fchips { display: flex; flex-wrap: wrap; gap: 10px; margin: 28px 0 14px; }
+.fchips button { font: inherit; font-size: 0.98rem; padding: 10px 20px; border: 1px solid var(--line); background: transparent; color: inherit; cursor: pointer; transition: background-color .2s, color .2s, border-color .2s; }
+.fchips button:hover { border-color: var(--ink); }
+.fchips button[aria-pressed="true"] { background: var(--ink); color: var(--marble); border-color: var(--ink); }
+.tbl-count { margin: 0 0 8px; font-size: 0.95rem; color: var(--ink-soft); }
+.tbl-wrap { overflow-x: auto; border-top: 1px solid var(--line); margin-top: 8px; }
+.tbl { width: 100%; min-width: 820px; border-collapse: collapse; font-size: 0.98rem; }
+.tbl-narrow { min-width: 640px; }
+.tbl th { text-align: left; font-weight: 400; font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); padding: 16px 16px 14px 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.tbl td { vertical-align: top; padding: 18px 16px 18px 0; border-bottom: 1px solid var(--line); color: var(--ink-soft); line-height: 1.55; }
+.tbl td:first-child { color: var(--ink); }
+.tbl .num { text-align: right; white-space: nowrap; padding-right: 20px; }
+.tbl-note { margin-top: 16px; max-width: 52em; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.7; }
+.plain-list { margin: 14px 0 0 1.2em; max-width: 52em; color: var(--ink-soft); line-height: 1.8; list-style: disc; }
