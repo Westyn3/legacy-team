@@ -69,3 +69,16 @@
     });
   });
 })();
+
+// GA4: downloads of the 5-Step Transition Plan (and any other PDF).
+(function () {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href$=".pdf"]');
+    if (!a || typeof gtag !== 'function') return;
+    gtag('event', 'plan_download', {
+      link_url: a.href,
+      file_name: a.getAttribute('href'),
+      page_path: location.pathname
+    });
+  });
+})();
